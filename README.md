@@ -2,7 +2,7 @@
 <h3 align="center">Learning • Building • Innovating</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=440&lines=Full+Stack+%2F+MERN+Developer;AI+%26+ML+Enthusiast;Final-Year+CSE+(AI)+Student;Open+to+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=440&lines=Learning+%2F+Building;AI+%26+;Penultimate year +CSE+(DS)+Student;Open+to+Opportunities" alt="Typing SVG" />
 </p>
 
 <p align="center">
