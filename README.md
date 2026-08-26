@@ -2,7 +2,7 @@
 <h3 align="center">Learning • Building • Innovating</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=440&lines=Learning+%2F+Building;AI+%26+;Penultimate year +CSE+(DS)+Student;Open+to+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=440&lines=DSA+%2F+Data Analysis;AI+%26+ML+Enthusiast;Penultimate-Year+CSE+(DS)+Student;Open+to+Opportunities" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ### 🚀 About Me
 
-- 🎓 Penultimate-year B.Tech CSE (DS) student, currently focused on exploring and building AI integrated projects
+- 🎓 Final-year B.Tech CSE (AI) student, currently focused on placement-ready full-stack and AI projects
 - 💻 Strongest technologies: **Java, JavaScript, Python, React**
 - 📚 Currently learning: **Data Structures & Algorithms, Databases, Python Libraries, Latest AI Models, Machine Learning, Java Core**
 - 🌱 Interests: full-stack web development and applied AI/ML
