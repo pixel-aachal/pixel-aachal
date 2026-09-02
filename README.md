@@ -12,7 +12,7 @@
 
 ### 🚀 About Me
 
-- 🎓 Final-year B.Tech CSE (AI) student, currently focused on placement-ready full-stack and AI projects
+- 🎓 Third-year B.Tech CSE (DS) student, currently focused on building and implementing. 
 - 💻 Strongest technologies: **Java, JavaScript, Python, React**
 - 📚 Currently learning: **Data Structures & Algorithms, Databases, Python Libraries, Latest AI Models, Machine Learning, Java Core**
 - 🌱 Interests: full-stack web development and applied AI/ML
