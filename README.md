@@ -26,7 +26,7 @@
 
 **Programming Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,c,js,py" />
+  <img src="https://skillicons.dev/icons?i=java,js,py" />
 </p>
 
 **Frontend Development**
