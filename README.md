@@ -13,11 +13,11 @@
 ### 🚀 About Me
 
 - 🎓 Third-year B.Tech CSE (DS) student, currently focused on building and implementing. 
-- 💻 Strongest technologies: **Java, JavaScript, Python, React**
-- 📚 Currently learning: **Data Structures & Algorithms, Databases, Python Libraries, Latest AI Models, Machine Learning, Java Core**
-- 🌱 Interests: full-stack web development and applied AI/ML
-- 🎯 Career goal: **[YOUR_CAREER_GOAL]**
-- 🛠️ Enjoys building: **[TYPES_OF_PROJECTS_YOU_ENJOY]**
+- 💻 Strongest technologies: **Java, Python**
+- 📚 Currently learning: **Data Structures & Algorithms, Databases, Python Libraries, Latest AI Models, Java Core**
+- 🌱 Interests: 
+- 🎯 Career goal: **[]**
+- 🛠️ Enjoys building: **[TYPES_OF_PROJECTS_YOU_ENJoying]**
 - 🤝 Open to collaboration: **[YES/NO — mention if open to open source / freelance / internships]**
 
 <hr>
