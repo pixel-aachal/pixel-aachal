@@ -2,7 +2,7 @@
 <h3 align="center">Learning • Building • Innovating</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=440&lines=Penultimate-Year+CSE+(DS)+Student;Building+impactful+digital+solutions;Open+to+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=440&lines=Penultimate-Year+CSE+(DS)+Student; Building+impactful+digital+solutions ;Open+to+Opportunities" alt="Typing SVG" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pixel-aachal&label=Profile%20Views&color=38BDF8&style=flat" alt="profile views" />
