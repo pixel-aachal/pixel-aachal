@@ -16,9 +16,9 @@
 - 💻 Strongest technologies: **Java, Python**
 - 📚 Currently learning: **Data Structures & Algorithms, Databases, Python Libraries, Latest AI Models, Java Core**
 - 🌱 Interests: 
-- 🎯 Career goal: ****
-- 🛠️ Enjoys building: ****
-- 🤝 Open to collaboration: ****
+- 🎯 Career goal: continuously adapting to emerging technologies and turns knowledge into meaningful innovation
+- 🛠️ Enjoys building: Building impactful digital solutions
+  
 
 <hr>
 
